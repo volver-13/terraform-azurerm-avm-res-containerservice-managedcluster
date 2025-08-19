@@ -315,6 +315,14 @@ Type: `bool`
 
 Default: `false`
 
+### <a name="input_custom_ca_trust_certificates_base64"></a> [custom\_ca\_trust\_certificates\_base64](#input\_custom\_ca\_trust\_certificates\_base64)
+
+Description: A list of base64 encoded custom CA trust certificates to be added to the AKS cluster. These certificates will be added to the trust store of all nodes in the cluster.
+
+Type: `list(string)`
+
+Default: `null`
+
 ### <a name="input_defender_log_analytics_workspace_id"></a> [defender\_log\_analytics\_workspace\_id](#input\_defender\_log\_analytics\_workspace\_id)
 
 Description: The log analytics workspace ID for the Microsoft Defender.

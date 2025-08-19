@@ -5,16 +5,17 @@ resource "azurerm_kubernetes_cluster" "this" {
   # Upgrade Configuration
   automatic_upgrade_channel = var.automatic_upgrade_channel
   # Additional Features
-  azure_policy_enabled             = var.azure_policy_enabled
-  cost_analysis_enabled            = var.sku_tier == "Free" ? false : var.cost_analysis_enabled
-  disk_encryption_set_id           = var.disk_encryption_set_id
-  dns_prefix                       = var.dns_prefix
-  dns_prefix_private_cluster       = var.dns_prefix_private_cluster
-  edge_zone                        = var.edge_zone
-  http_application_routing_enabled = var.http_application_routing_enabled
-  image_cleaner_enabled            = var.image_cleaner_enabled
-  image_cleaner_interval_hours     = var.image_cleaner_interval_hours
-  kubernetes_version               = var.kubernetes_version
+  azure_policy_enabled                = var.azure_policy_enabled
+  cost_analysis_enabled               = var.sku_tier == "Free" ? false : var.cost_analysis_enabled
+  custom_ca_trust_certificates_base64 = var.custom_ca_trust_certificates_base64
+  disk_encryption_set_id              = var.disk_encryption_set_id
+  dns_prefix                          = var.dns_prefix
+  dns_prefix_private_cluster          = var.dns_prefix_private_cluster
+  edge_zone                           = var.edge_zone
+  http_application_routing_enabled    = var.http_application_routing_enabled
+  image_cleaner_enabled               = var.image_cleaner_enabled
+  image_cleaner_interval_hours        = var.image_cleaner_interval_hours
+  kubernetes_version                  = var.kubernetes_version
   # Access Control Configuration
   local_account_disabled  = var.local_account_disabled
   node_os_upgrade_channel = var.node_os_channel_upgrade

@@ -231,6 +231,12 @@ variable "create_nodepools_before_destroy" {
   nullable    = false
 }
 
+variable "custom_ca_trust_certificates_base64" {
+  type        = list(string)
+  default     = null
+  description = "A list of base64 encoded custom CA trust certificates to be added to the AKS cluster. These certificates will be added to the trust store of all nodes in the cluster."
+}
+
 variable "defender_log_analytics_workspace_id" {
   type        = string
   default     = null
